@@ -1,0 +1,249 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    width: 100vw;
+}
+.header{
+    display: flex;
+    background-color: orange;
+    color: white;
+    justify-content: space-between;
+    align-items: center;
+    padding:10px;
+}
+.h{
+    background-color:black;
+    color:#00ffcc;
+}
+.dd{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+h1{
+    font-size: 1.4em;
+    font-weight: 900;
+    font-family: "Alan Sans", sans-serif;
+}
+.dark{
+    color: white;
+    cursor: pointer;
+}
+.main{
+    background-color: aqua;
+}
+.m{
+    background-color: rgba(0, 0, 0, 0.808);
+}
+.uname{
+    text-align: center;
+    padding: 15px;
+}
+.uu{
+    color: red;
+    font-size: 25px;
+    font-weight: 900;
+    border: 2px solid;
+    border-radius: 5px;
+    padding: 5px;
+    border-color: red;
+}
+.uuu{
+    color: #00ffcc;
+    border: 2px solid;
+    border-color:1px solid #00ffcc;
+}
+.image{
+    width: 200px;
+    height: 200px;
+    border-radius: 5px;
+    
+}
+.ii{
+    box-shadow: 0px 0px 5px blue;
+
+}
+.i{
+    box-shadow: 0px 0px 5px #00ffcc;
+}
+.images{
+    display: grid;
+    gap: 30px 80px;
+    justify-content: center;
+    grid-template-columns:200px 200px 200px;
+}
+.un{
+    padding: 30px;
+}
+.u{
+    padding: 5px 25px;
+}
+.form-section{
+    display: flex;
+    justify-content: space-around;
+}
+.fo{
+    padding: 10px;
+    font-size: 20px;
+    color:red;
+    font-weight: 600;
+}
+.foo{
+    color: #00ffcc;
+}
+input[type="text"]{
+    background-color: rgba(240, 248, 255, 0);
+    border: 1px solid red;
+    padding: 5px;
+    border-radius: 3px;
+    color: red;
+    font-size: 15px;
+    font-weight: 900;
+    /* margin-left: 79px; */
+}
+input[type="email"]{
+    background-color: rgba(240, 248, 255, 0);
+    border: 1px solid red;
+    padding: 5px;
+    border-radius: 3px;
+    color: red;
+    font-size: 15px;
+    font-weight: 900;
+    /* margin-left: 79px; */
+}
+input[type="number"]{
+    background-color: rgba(240, 248, 255, 0);
+    border: 1px solid red;
+    padding: 5px;
+    border-radius: 3px;
+    color:  red;
+    font-size: 15px;
+    font-weight: 900;
+
+}
+input[type="submit"]{
+    padding: 10px 25px;
+    border-radius: 5px;
+    border: none;
+    background-color: red;
+    color:white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+footer{
+    background-color: rgba(0, 0, 0, 0.756);
+    color: rgb(255, 255, 255);
+}
+.footer-content{
+    padding: 20px 10px ;
+}
+.sn{
+    font-size: 25px;
+    font-weight: 500;
+}
+.snn{
+    color: #00ffcc;
+}
+.fi{
+    display: flex;
+    flex-direction: column;
+}
+.f2{
+    display: flex;
+    flex-direction: column;
+}
+.links{
+    display: flex;
+    justify-content:space-evenly;
+}
+.links a{
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.806);
+    color: rgba(0, 0, 255, 0.904);
+    font-size: 20px;
+    font-weight: 600;
+}
+.links a:hover{
+    color: rgba(255, 255, 255, 0.678);
+}
+.copy{
+    color: rgb(194, 185, 185);
+    font-size: 18px;
+    text-align: center;
+}
+.copyy{
+    color:#00ffcc;
+}
+@media (max-width : 600px){
+    .image{
+        width: 150px;
+        height: 150px;
+        border-radius: 5px;
+    
+}
+    .images{
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .links a{
+        color: rgba(91, 91, 241, 0.922);
+        font-size: 15px;
+    }
+    .sn{
+    font-size: 15px;
+    font-weight: 500;
+    }
+}
+@media (max-width : 445px){
+    .image{
+        width: 100px;
+        height: 100px;
+        border-radius: 5px;
+    
+}
+    .images{
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .links a{
+        color: rgba(91, 91, 241, 0.922);
+        font-size: 15px;
+    }
+    .sn{
+    font-size: 15px;
+    font-weight: 700;
+    }
+    h1{
+    font-size: 1.1em;
+    font-weight: 700;
+    font-family: "Alan Sans", sans-serif;
+    }
+}
+
+body.dark input[type="text"],
+body.dark input[type="email"],
+body.dark input[type="number"]{
+    background-color: #1e1e1e;
+    border: 1px solid #00ffcc;
+    color: #00ffcc;
+}
+
+body.dark input::placeholder{
+    color: #9fffea;
+}
+
+body.dark input[type="submit"]{
+    background-color: #00ffcc;
+    color: #000;
+}
+body.dark .links a{
+    color: #00ffcca5;
+}
