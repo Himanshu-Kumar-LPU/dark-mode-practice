@@ -200,7 +200,7 @@ footer{
     font-weight: 500;
     }
 }
-@media (max-width : 445px){
+/* @media (max-width : 445px){
     .image{
         width: 100px;
         height: 100px;
@@ -226,7 +226,7 @@ footer{
     font-weight: 700;
     font-family: "Alan Sans", sans-serif;
     }
-}
+} */
 
 body.dark input[type="text"],
 body.dark input[type="email"],
